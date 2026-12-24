@@ -16,7 +16,7 @@ I build websites, apps, and systems from start to finish: I design the interface
 
 ### About me
 
-I study Systems Analysis and Development at **FATEC Ferraz de Vasconcelos** and have a technical degree in Industrial Automation from **IFSP**. I'm also an R&D fellow on REDI-SUS, a digital health project linked to RNP, where my team and I build **Heal+**. When I'm not doing web or mobile, I'm making games in Unity and GameMaker.
+I study Systems Analysis and Development at **FATEC Ferraz de Vasconcelos** and have a technical degree in Industrial Automation from **IFSP**. I'm also an R&D fellow on REDI-SUS, a digital health project linked to RNP, where my team and I build **Heal+**. When I'm not doing web or mobile, I'm making games in Godot and GameMaker.
 
 ### Projects
 
@@ -29,7 +29,7 @@ I study Systems Analysis and Development at **FATEC Ferraz de Vasconcelos** and 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" alt="React, Next.js, TypeScript, JavaScript, Tailwind, Node.js, Java, Spring Boot, Python, PostgreSQL, MySQL, Flutter, Dart, Kotlin, Unity, GameMaker, Figma, Git">
+  <img src="assets/stack-light.svg" alt="React, Next.js, TypeScript, JavaScript, Tailwind, Node.js, Java, Spring Boot, Python, PostgreSQL, MySQL, Flutter, Dart, Kotlin, Godot, GameMaker, Figma, Git">
 </picture>
 
 ### Certifications
