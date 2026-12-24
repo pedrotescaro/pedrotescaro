@@ -1,5 +1,3 @@
-<img src="assets/killua-hero.png" align="right" width="230" alt="Killua, from Hunter x Hunter">
-
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg">
