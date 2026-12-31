@@ -20,6 +20,7 @@ I study Systems Analysis and Development at **FATEC Ferraz de Vasconcelos** and 
 
 - **[Heal+](https://healplus-one.vercel.app/)**: wound care platform that keeps patients, images, and assessments in one place ([code](https://github.com/healplus/healplus))
 - **[Stacklyst](https://stacklyst.vercel.app/)**: gamified social network where developers share projects and earn XP ([code](https://github.com/pedrotescaro/Stacklyst))
+- **[Bate-Ponto](https://batepontoapp.vercel.app/)** helps students plan their week, track study time, and review flashcards with spaced repetition ([code](https://github.com/pedrotescaro/bateponto))
 - **[Sacoly](https://sacoly.vercel.app/)**: a talking grocery bag that remembers your list, demo with sample prices ([code](https://github.com/pedrotescaro/sacoly))
 - **[Async](https://async-ia.vercel.app/)**: open source desktop assistant that runs on local AI ([code](https://github.com/pedrotescaro/async))
 
